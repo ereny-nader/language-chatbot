@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Chatbot - LinguaChat</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-root="../">
+<div class="app">
+
+  <!-- ===== STUDENT SIDEBAR (copy to every student page) ===== -->
+  <aside id="side">
+    <h2>LinguaChat</h2>
+    <a href="../student/dashboard.html">Dashboard</a>
+    <a href="../student/quiz.html">Quiz</a>
+    <a href="../student/documents.html">Documents</a>
+    <a href="../student/language.html">Languages</a>
+    <a href="../student/chatbot.html" class="on">Chatbot</a>
+    <a href="../student/discussion.html">Discussion</a>
+    <a href="../home/profile.html" class="out">Profile</a>
+            <a href="../home/Home.html" class="out" id="logout">Log out</a>
+  </aside>
+  <!-- ===== END SIDEBAR ===== -->
+
+  <main>
+    <div class="top">
+      <div>
+        <button id="menu" aria-label="Menu">&#9776;</button>
+        <h1 style="display:inline">Chatbot</h1>
+      </div>
+      <span class="who" id="who"></span>
+    </div>
+
+    <div class="chat">
+      <section class="panel pane">
+        <div class="opts">
+          <b id="info"></b>
+          <a href="../student/language.html" class="newlang">Change language</a>
+          <button class="btn ghost" id="new">New conversation</button>
+        </div>
+        <div class="msgs" id="msgs" aria-live="polite"></div>
+        <div class="send">
+          <input id="inp" placeholder="Type a message and press Enter" autocomplete="off">
+          <button class="btn" id="go">Send</button>
+        </div>
+      </section>
+
+      <section class="side">
+        <div class="panel"><h3>Corrections</h3><div id="fixes"><p class="empty">Mistakes in your messages will show up here.</p></div></div>
+        <div class="panel"><h3>New words</h3><div id="words"><p class="empty">Suggested vocabulary appears here.</p></div></div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<script src="../js/data.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/chatbot.js"></script>
+</body>
+</html>

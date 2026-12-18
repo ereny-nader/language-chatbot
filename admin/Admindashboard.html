@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - LinguaChat</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body data-root="../">
+
+    <!-- Wrapper: puts the sidebar and the main content side by side -->
+    <div class="admin-layout">
+
+        <!-- ===== SIDEBAR ===== -->
+        <aside id="side">
+            <h2>LinguaChat</h2>
+
+            <a href="../admin/Admindashboard.html" class="on">Dashboard</a>
+            <a href="../admin/users.html">Users Management</a>
+            <a href="../admin/chatbot-settings.html">Chatbot Settings</a>
+            <a href="../admin/forum.html">Forum Management</a>
+            <a href="../admin/analytics.html">Analytics</a>
+            <a href="../home/profile.html" class="out">Profile</a>
+            <a href="../home/Home.html" class="out" id="logout">Log out</a>
+        </aside>
+        <!-- ===== END SIDEBAR ===== -->
+
+
+        <!-- ===== MAIN CONTENT ===== -->
+        <main>
+
+            <div class="top">
+                <div>
+                    <button id="menu" aria-label="Menu">&#9776;</button>
+                </div>
+
+                <span class="who" id="who"></span>
+            </div>
+
+            <!-- Stat cards (filled in by Admindashboard.js) -->
+            <div class="stats" id="stats"></div>
+
+            <!-- Charts -->
+            <div class="charts">
+
+                <div class="card">
+                    <h3>Chatbot conversations this week</h3>
+                    <div class="cwrap">
+                        <canvas id="c1"></canvas>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Users by role</h3>
+                    <div class="cwrap">
+                        <canvas id="c2"></canvas>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Recent activity -->
+            <div class="card">
+                <h3>Recent activity</h3>
+                <ul class="act" id="act"></ul>
+            </div>
+
+        </main>
+        <!-- ===== END MAIN CONTENT ===== -->
+
+    </div>
+
+
+    <!-- ===== SCRIPTS (order matters) ===== -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+    <script src="../js/data.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/Admindashboard.js"></script>
+
+</body>
+</html>

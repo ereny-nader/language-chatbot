@@ -1,0 +1,104 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Students List | LinguaFlow</title>
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/TutorStudents.css">
+  </head>
+
+  <body>
+    <div class="app">
+
+  <!-- ===== STUDENT SIDEBAR (copy to every student page) ===== -->
+  <aside id="side">
+    <h2>LinguaChat</h2>
+    <a href="../tutor/index.html">Dashboard</a>
+      <a href="../tutor/studentsList.html">Students</a>
+      <a href="../tutor/resources.html">Resources</a>
+      <a href="../tutor/forum.html">Forum</a>
+      <a href="../tutor/tutor-analytics.html">Analytics</a>
+    <a href="../home/profile.html" class="out">Profile</a>
+            <a href="../home/Home.html" class="out" id="logout">Log out</a>
+  </aside>
+  <!-- ===== END SIDEBAR ===== -->
+    <main class="students-page">
+        <div class="top">
+      <div>
+        <button id="menu" aria-label="Menu">&#9776;</button>
+      </div>
+      <span class="who" id="who"></span>
+    </div>
+      <div class="students-container">
+
+        <div class="students-heading">
+          <div>
+            <p class="students-label">TUTOR AREA / STUDENTS</p>
+            <h1>My Students</h1>
+            <p>View students and follow their learning progress.</p>
+          </div>
+
+          <span class="students-count">6 Students</span>
+        </div>
+
+        <section class="students-card">
+          <div class="students-card-header">
+            <div>
+              <h2>Students List</h2>
+              <p>Students learning your languages</p>
+            </div>
+
+            <div class="students-filters">
+              <input
+                id="student-search"
+                type="search"
+                placeholder="Search students..."
+              >
+
+              <select id="student-language">
+                <option value="All">All Languages</option>
+                <option>English</option>
+                <option>French</option>
+                <option>German</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="students-table-scroll">
+            <table class="students-table">
+              <thead>
+                <tr>
+                  <th>Student</th>
+                  <th>Language</th>
+                  <th>Level</th>
+                  <th>Progress</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+
+              <tbody id="student-rows"></tbody>
+            </table>
+          </div>
+
+          <p class="students-empty" id="student-empty" hidden>
+            No students found.
+          </p>
+        </section>
+
+        <p class="students-note">
+          Phase 1 prototype: student information and progress are sample data.
+        </p>
+
+      </div>
+
+      <div id="student-modal-root"></div>
+    </main>
+
+    <script src="../js/students.js"></script>
+    <script src="../js/data.js"></script>
+    <script src="../js/auth.js"></script>
+  </body>
+</html>

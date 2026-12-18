@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Analytics | LinguaFlow</title>
+
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/TutorAnalytics.css">
+</head>
+
+<body>
+  <div class="app">
+
+    <!-- ===== TUTOR SIDEBAR (same as the other tutor pages + Analytics) ===== -->
+    <aside id="side">
+      <h2>LinguaChat</h2>
+      <a href="../tutor/index.html">Dashboard</a>
+      <a href="../tutor/studentsList.html">Students</a>
+      <a href="../tutor/resources.html">Resources</a>
+      <a href="../tutor/forum.html">Forum</a>
+      <a href="../tutor/tutor-analytics.html" class="on">Analytics</a>
+      <a href="../home/profile.html" class="out">Profile</a>
+      <a href="../home/Home.html" class="out" id="logout">Log out</a>
+    </aside>
+    <!-- ===== END SIDEBAR ===== -->
+
+    <main class="analytics-page">
+      <div class="top">
+        <div>
+          <button id="menu" aria-label="Menu">&#9776;</button>
+        </div>
+        <span class="who" id="who"></span>
+      </div>
+
+      <div class="analytics-container">
+
+        <!-- Page heading + filters -->
+        <div class="analytics-heading">
+          <div>
+            <p class="analytics-label">TUTOR AREA / ANALYTICS</p>
+            <h1>Student Analytics</h1>
+            <p>Review the progress of the students you support.</p>
+          </div>
+
+          <div class="analytics-filters">
+            <input id="analytics-search" type="search" placeholder="Search students...">
+            <select id="analytics-language">
+              <option value="All">All Languages</option>
+              <option>English</option>
+              <option>French</option>
+              <option>German</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Summary cards -->
+        <div class="analytics-summary">
+          <div class="analytics-summary-card">
+            <span>Students Reviewed</span>
+            <strong id="sum-students">0</strong>
+          </div>
+          <div class="analytics-summary-card">
+            <span>Average Quiz Score</span>
+            <strong id="sum-quiz">0%</strong>
+          </div>
+          <div class="analytics-summary-card">
+            <span>Sessions This Week</span>
+            <strong id="sum-sessions">0</strong>
+          </div>
+          <div class="analytics-summary-card">
+            <span>Need Support</span>
+            <strong id="sum-support">0</strong>
+          </div>
+        </div>
+
+        <!-- Shown when no student matches the search/filter -->
+        <p class="analytics-empty" id="analytics-empty" hidden>No students found.</p>
+
+        <div id="analytics-content">
+
+          <!-- Four panels -->
+          <div class="analytics-grid">
+            <section class="analytics-panel">
+              <h2>Quiz Scores</h2>
+              <p>Average of each student's recent quizzes</p>
+              <div id="quiz-bars"></div>
+            </section>
+
+            <section class="analytics-panel">
+              <h2>Learning Activity</h2>
+              <p>Sessions completed per day this week</p>
+              <div class="analytics-columns" id="activity-columns"></div>
+            </section>
+
+            <section class="analytics-panel">
+              <h2>Proficiency Levels</h2>
+              <p>How your students are spread across levels</p>
+              <div id="level-bars"></div>
+            </section>
+
+            <section class="analytics-panel">
+              <h2>Common Mistakes</h2>
+              <p>Mistakes made most often by your students</p>
+              <div id="mistakes"></div>
+            </section>
+          </div>
+
+          <!-- Student progress table -->
+          <section class="analytics-panel analytics-table-panel">
+            <h2>Student Progress</h2>
+            <p>Quiz results and activity for each student</p>
+
+            <div class="analytics-table-scroll">
+              <table class="analytics-table">
+                <thead>
+                  <tr>
+                    <th>Student</th>
+                    <th>Language</th>
+                    <th>Level</th>
+                    <th>Quiz Average</th>
+                    <th>Sessions / Week</th>
+                    <th>Trend</th>
+                    <th>Needs Practice</th>
+                  </tr>
+                </thead>
+                <tbody id="analytics-rows"></tbody>
+              </table>
+            </div>
+          </section>
+
+        </div>
+
+        <p class="analytics-note">
+          Phase 1 prototype: analytics use sample data for students you are authorized to support. Nothing is saved.
+        </p>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="../js/tutor-analytics.js"></script>
+</body>
+
+</html>

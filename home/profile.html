@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | LinguaFlow</title>
+
+    <link rel="stylesheet" href="../css/Publicstyle.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <a href="../home/Home.html" class="logo">LinguaFlow</a>
+
+        <nav>
+            <a href="../home/Home.html">Home</a>
+            <a href="../home/profile.html" class="active">Profile</a>
+            <a href="../home/Home.html" id="logout-link" class="nav-button">Log Out</a>
+        </nav>
+    </header>
+
+    <main class="profile-container">
+
+        <!-- Profile banner -->
+        <section class="profile-banner">
+            <div class="profile-avatar" id="profile-avatar">A</div>
+
+            <div>
+                <span class="tagline">YOUR PERSONAL SPACE</span>
+                <h1 id="profile-heading">My Profile</h1>
+                <p>Manage your information and learning preferences.</p>
+            </div>
+        </section>
+
+        <!-- Profile form -->
+        <section class="profile-card">
+
+            <div class="profile-card-heading">
+                <div>
+                    <h2>Personal Information</h2>
+                    <p>Update your account details.</p>
+                </div>
+            </div>
+
+            <form id="profile-form">
+
+                <div class="form-group">
+                    <label for="profile-name">Full Name</label>
+                    <input type="text" id="profile-name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="profile-email">Email Address</label>
+                    <input type="email" id="profile-email" readonly>
+                </div>
+
+                <div class="form-group">
+                    <label for="profile-role">Account Type</label>
+                    <input type="text" id="profile-role" readonly>
+                </div>
+
+                <div class="form-group">
+                    <label for="preferred-language">Preferred Language</label>
+                    <select id="preferred-language">
+                        <option value="English">English</option>
+                        <option value="Spanish">Spanish</option>
+                        <option value="French">French</option>
+                        <option value="German">German</option>
+                        <option value="Arabic">العربية (Arabic)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="learning-goal">Learning Goal</label>
+                    <select id="learning-goal">
+                        <option value="Conversation">Improve conversation</option>
+                        <option value="Grammar">Improve grammar</option>
+                        <option value="Vocabulary">Expand vocabulary</option>
+                        <option value="Writing">Improve writing</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="button primary-button">
+                    Save Changes
+                </button>
+
+                <p id="profile-message" class="form-message" aria-live="polite"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; <span id="current-year"></span> LinguaFlow.</p>
+    </footer>
+
+</body>
+</html>

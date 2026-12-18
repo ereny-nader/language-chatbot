@@ -1,0 +1,73 @@
+
+<html lang="en">
+<head>
+<title>Documents</title>
+<link rel="stylesheet" href="../css/Erenystyle.css">
+<style>
+  
+.filters{display:flex;flex-direction:column;gap:1.25rem;padding:1.25rem}
+.pick{border:0;margin:0;padding:0}
+.pick legend{font-weight:600;padding:0;margin-bottom:.5rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip input{position:absolute;opacity:0}
+.chip span{display:inline-block;padding:.45rem .85rem;border:1px solid var(--line);border-radius:6px;cursor:pointer;background:var(--paper)}
+.chip span:hover{border-color:var(--action)}
+.chip input:checked+span{background:var(--action);border-color:var(--action);color:#fff;font-weight:600}
+.chip input:focus-visible+span{outline:3px solid var(--action);outline-offset:2px}
+#count{margin:1.25rem 0 .5rem;color:var(--muted)}
+.doc{display:grid;grid-template-columns:1fr auto;gap:.5rem 1rem;align-items:center;padding:1rem 1.25rem;border-bottom:1px solid var(--line);border-left:6px solid var(--c)}
+.doc:last-child{border-bottom:0}
+.doc h3{margin:0;font-size:1.1rem}
+.doc p{margin:.15rem 0 0;color:var(--muted)}
+.doc .meta{margin-top:.35rem;font-size:.85rem}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:0 .6rem;margin-right:.4rem;background:var(--bg)}
+.acts{display:flex;gap:.5rem;flex-wrap:wrap}
+.acts a{text-decoration:none;display:inline-block}
+@media (max-width:600px){.doc{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body data-root="../">
+<div class="app">
+
+  <!-- ===== STUDENT SIDEBAR (copy to every student page) ===== -->
+  <aside id="side">
+    <h2>LinguaChat</h2>
+    <a href="../student/dashboard.html">Dashboard</a>
+    <a href="../student/quiz.html">Quiz</a>
+    <a href="../student/documents.html" class="on">Documents</a>
+    <a href="../student/language.html">Languages</a>
+    <a href="../student/chatbot.html">Chatbot</a>
+    <a href="../student/discussion.html">Discussion</a>
+    <a href="../home/profile.html" class="out">Profile</a>
+            <a href="../home/Home.html" class="out" id="logout">Log out</a>
+  </aside>
+  <!-- ===== END SIDEBAR ===== -->
+
+  <main>
+    <div class="top">
+      <div>
+        <button id="menu" aria-label="Menu">&#9776;</button>
+        <h1 style="display:inline">Learning documents</h1>
+      </div>
+      <span class="who" id="who"></span>
+    </div>
+
+    <p class="sub">Choose a document to improve your language. Open it in your browser or download it as a PDF.</p>
+
+    <h2>Filter documents</h2>
+    <div class="panel filters">
+      <fieldset class="pick"><legend>Language</legend><div class="chips" id="langs"></div></fieldset>
+      <fieldset class="pick"><legend>Category</legend><div class="chips" id="cats"></div></fieldset>
+    </div>
+
+    <p id="count" role="status" aria-live="polite"></p>
+    <div class="panel" id="docs"></div>
+  </main>
+</div>
+
+<script src="../js/data.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/documents.js"></script>
+</body>
+</html>

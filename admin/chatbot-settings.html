@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Chatbot settings - LinguaChat</title>
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body data-root="../">
+    <div class="app">
+      <aside id="side">
+    <h2>LinguaChat</h2>
+    <a href="../admin/Admindashboard.html">Dashboard</a>
+    <a href="../admin/users.html">Users Management</a>
+    <a href="../admin/chatbot-settings.html" class="on">Chatbot Settings</a>
+    <a href="../admin/forum.html">Forum Management</a>
+    <a href="../admin/analytics.html">Analytics</a>
+    <a href="../home/profile.html" class="out">Profile</a>
+            <a href="../home/Home.html" class="out" id="logout">Log out</a>
+  </aside>
+      <main>
+        <div class="top">
+      <div>
+        <button id="menu" aria-label="Menu">&#9776;</button>
+      </div>
+      <span class="who" id="who"></span>
+    </div>
+        <div class="grid2">
+          <div class="card">
+            <h3>Chatbot behavior</h3>
+            <label for="bn">Chatbot name</label><input id="bn"><div class="err" id="ebn"></div>
+            <label for="bt">Tone</label>
+            <select id="bt"><option>Friendly</option><option>Formal</option><option>Playful</option></select>
+            <label for="bl">Reply length</label>
+            <select id="bl"><option>Short</option><option>Medium</option><option>Long</option></select>
+            <label for="bg">Greeting message</label><textarea id="bg" rows="3"></textarea><div class="err" id="ebg"></div>
+          </div>
+
+          <div class="card">
+            <h3>Learning options</h3>
+            <label class="chk"><input type="checkbox" data-opt="corrections"> Correct students' mistakes</label>
+            <label class="chk"><input type="checkbox" data-opt="explanations"> Explain each correction</label>
+            <label class="chk"><input type="checkbox" data-opt="wordOfDay"> Suggest a new word after each reply</label>
+            <label class="chk"><input type="checkbox" data-opt="quizzes"> Offer a quick quiz after each chat</label>
+            <label for="goal">Daily goal (messages per student)</label>
+            <input id="goal" type="number" min="1" max="200"><div class="err" id="egoal"></div>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <h3>Available languages</h3>
+            <div id="langs"></div>
+            <div class="add"><input id="nl" placeholder="Add a language"><button id="addl">Add</button></div>
+            <div class="err" id="el"></div>
+          </div>
+
+          <div class="card">
+            <h3>Difficulty levels</h3>
+            <div id="levels"></div>
+            <label for="dl">Default level for new chats</label>
+            <select id="dl"></select>
+            <div class="err" id="elv"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Conversation topics</h3>
+          <div class="chips" id="topics"></div>
+          <div class="add"><input id="nt" placeholder="Add a topic"><button id="addt">Add</button></div>
+          <div class="err" id="et"></div>
+        </div>
+
+        <div class="row">
+          <span id="note"></span>
+          <button id="reset">Discard changes</button>
+          <button class="pri" id="save">Save settings</button>
+        </div>
+      </main>
+    </div>
+    <script src="../js/data.js"></script><script src="../js/auth.js"></script><script src="../js/chatbot-settings.js"></script>
+  </body>
+</html>

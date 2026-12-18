@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <title>Tutor Dashboard | LinguaFlow</title>
+
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/TutorDashboard.css">
+</head>
+
+<body>
+  <div class="app">
+
+  <!-- ===== STUDENT SIDEBAR (copy to every student page) ===== -->
+  <aside id="side">
+    <h2>LinguaChat</h2>
+    <a href="../tutor/index.html">Dashboard</a>
+      <a href="../tutor/studentsList.html">Students</a>
+      <a href="../tutor/resources.html">Resources</a>
+      <a href="../tutor/forum.html">Forum</a>
+      <a href="../tutor/tutor-analytics.html">Analytics</a>
+    <a href="../home/profile.html" class="out">Profile</a>
+            <a href="../home/Home.html" class="out" id="logout">Log out</a>
+  </aside>
+  <!-- ===== END SIDEBAR ===== -->
+
+  <main>
+    <div class="top">
+      <div>
+        <button id="menu" aria-label="Menu">&#9776;</button>
+      </div>
+      <span class="who" id="who"></span>
+    </div>
+
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main class="tutor-page">
+    <div class="tutor-container">
+
+      <!-- ----- Page heading ----- -->
+      <div class="tutor-heading">
+        <div>
+          <p class="tutor-eyebrow">TUTOR AREA / DASHBOARD</p>
+          <h1>Welcome back, Tutor! 👋</h1>
+          <p>Here is an overview of your learning community.</p>
+        </div>
+
+        <span class="tutor-demo">Prototype · Sample data</span>
+      </div>
+
+
+      <!-- ----- Stat cards ----- -->
+      <div class="tutor-stats">
+
+        <div class="tutor-stat">
+          <span>👥</span>
+          <p>My Students</p>
+          <strong>6</strong>
+          <small>Students in your languages</small>
+        </div>
+
+        <div class="tutor-stat">
+          <span>💬</span>
+          <p>Recent Questions</p>
+          <strong>3</strong>
+          <small>Latest student questions</small>
+        </div>
+
+        <div class="tutor-stat">
+          <span>📚</span>
+          <p>Shared Resources</p>
+          <strong>4</strong>
+          <small>Learning materials</small>
+        </div>
+
+        <div class="tutor-stat">
+          <span>🗣️</span>
+          <p>Forum Discussions</p>
+          <strong>4</strong>
+          <small>Student discussions</small>
+        </div>
+
+      </div>
+
+
+      <!-- ----- Two-column grid: questions + quick access ----- -->
+      <div class="tutor-grid">
+
+        <!-- Recent student questions (filled in by js/dashboard.js) -->
+        <section class="tutor-panel">
+          <div class="tutor-panel-title">
+            <div>
+              <h2>Recent student questions</h2>
+              <p>Latest questions from language learners</p>
+            </div>
+
+            <span class="tutor-chip">3 recent</span>
+          </div>
+
+          <div id="recent-questions"></div>
+        </section>
+
+
+        <!-- Quick access links -->
+        <section class="tutor-panel">
+          <div class="tutor-panel-title">
+            <div>
+              <h2>Quick access</h2>
+              <p>Go to your main tutor tools</p>
+            </div>
+          </div>
+
+          <div class="tutor-actions">
+
+            <a href="students.html">
+              👥
+              <span>
+                <strong>Students List</strong>
+                <small>View students and their progress</small>
+              </span>
+              <b>›</b>
+            </a>
+
+            <a href="resources.html">
+              📁
+              <span>
+                <strong>Resources</strong>
+                <small>Manage learning materials</small>
+              </span>
+              <b>›</b>
+            </a>
+
+            <a href="forum.html">
+              💭
+              <span>
+                <strong>Discussion Forum</strong>
+                <small>Answer student questions</small>
+              </span>
+              <b>›</b>
+            </a>
+
+          </div>
+        </section>
+
+      </div>
+
+
+      <!-- ----- Footer note ----- -->
+      <p class="tutor-note">
+        Phase 1 prototype: these numbers and questions are examples, not live student data.
+      </p>
+
+    </div>
+  </main>
+
+
+  <!-- ========== SCRIPTS ========== -->
+  <script src="../js/dashboard.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz</title>
+<link rel="stylesheet" href="../css/Erenystyle.css">
+</head>
+<body data-root="../">
+<div class="app">
+
+  <!-- ===== STUDENT SIDEBAR (copy to every student page) ===== -->
+  <aside id="side">
+    <h2>LinguaChat</h2>
+    <a href="../student/dashboard.html">Dashboard</a>
+    <a href="../student/quiz.html" class="on">Quiz</a>
+    <a href="../student/documents.html">Documents</a>
+    <a href="../student/language.html">Languages</a>
+    <a href="../student/chatbot.html">Chatbot</a>
+    <a href="../student/discussion.html">Discussion</a>
+    <a href="../home/profile.html" class="out">Profile</a>
+            <a href="../home/Home.html" class="out" id="logout">Log out</a>
+  </aside>
+  <!-- ===== END SIDEBAR ===== -->
+
+  <main>
+    <div class="top">
+      <div>
+        <button id="menu" aria-label="Menu">&#9776;</button>
+        <h1 style="display:inline">Quiz</h1>
+      </div>
+      <span class="who" id="who"></span>
+    </div>
+
+    <p class="sub">Answer 10 questions in your chosen language and level. You see your score and the correct answers as soon as you submit.</p>
+
+    <h2>Choose a quiz</h2>
+    <div class="panel setup">
+      <fieldset class="pick"><legend>Language (choose one)</legend><div class="chips" id="langs"></div></fieldset>
+      <fieldset class="pick"><legend>Level</legend><div class="chips" id="levels"></div></fieldset>
+      <button class="btn" id="start" type="button">Start quiz</button>
+      <button class="btn ghost" id="generate" type="button">Generate a new quiz with AI</button>
+    </div>
+    <p class="notice" id="notice" hidden role="alert"></p>
+
+    <form id="quiz" class="panel" hidden novalidate style="margin-top:1.5rem">
+      <div class="head"><b id="qtitle"></b></div>
+      <div id="qs"></div>
+      <div class="bar-bottom">
+        <button class="btn" type="submit">Submit quiz</button>
+        <span id="msg" role="alert"></span>
+      </div>
+    </form>
+
+    <section id="result" hidden style="margin-top:1.5rem">
+      <div class="panel" style="padding:1.25rem">
+        <p class="sub" id="rtitle"></p>
+        <p class="score" id="rscore"></p>
+        <p id="rnote" class="sub"></p>
+        <p style="margin-bottom:0"><button class="btn" id="again" type="button">Take another quiz</button>
+        <a class="btn ghost" style="display:inline-block;text-decoration:none;margin-left:.5rem" href="dashboard.html">Go to dashboard</a></p>
+      </div>
+      <h2>Correct answers</h2>
+      <div class="panel" id="review"></div>
+    </section>
+  </main>
+</div>
+
+<script src="../js/data.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/quiz.js"></script>
+</body>
+</html>

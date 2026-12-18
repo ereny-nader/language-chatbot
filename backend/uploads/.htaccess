@@ -1,0 +1,2 @@
+# PDFs can only be opened through the API (DocumentController), not by typing the file address
+Require all denied

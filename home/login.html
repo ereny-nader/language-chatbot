@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | LinguaFlow</title>
+
+    <link rel="stylesheet" href="../css/Publicstyle.css">
+    
+</head>
+
+<body class="auth-body">
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <a href="../home/Home.html" class="logo">LinguaFlow</a>
+
+        <nav>
+            <a href="../home/Home.html">Home</a>
+            <a href="../home/signup.html">Sign Up</a>
+        </nav>
+    </header>
+
+    <!-- Login Section -->
+    <main class="auth-container">
+        <div class="auth-card">
+
+            <a href="../home/Home.html" class="back-link">← Back to Home</a>
+
+            <div class="auth-heading">
+                <div class="auth-icon">💬</div>
+                <h1>Welcome Back!</h1>
+                <p>Log in to continue your language learning journey.</p>
+            </div>
+
+            <form id="login-form">
+
+                <div class="form-group">
+                    <label for="login-email">Email Address</label>
+                    <input
+                        type="email"
+                        id="login-email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input
+                        type="password"
+                        id="login-password"
+                        name="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+
+                <div style="text-align: right; margin-bottom: 20px;">
+                    <a
+                        href="#"
+                        style="color: var(--primary); font-size: 13px; font-weight: 700;"
+                    >
+                        Forgot Password?
+                    </a>
+                </div>
+
+                <button type="submit" class="button primary-button full-width">
+                    Log In
+                </button>
+
+                <p id="login-message" class="form-message" aria-live="polite"></p>
+
+            </form>
+
+            <div class="auth-switch">
+                Don't have an account?
+                <a href="../home/signup.html">Sign Up</a>
+            </div>
+
+        </div>
+        <p id="login-message" class="form-message" aria-live="polite"></p>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="../home/Home.html" class="logo">LinguaFlow</a>
+        <p>Learn a language. Connect with the world.</p>
+    </footer>
+  <script src="../js/data.js"></script>
+    <script src="../js/script.js"></script>
+    <script src="../js/auth.js"></script>
+</body>
+</html>

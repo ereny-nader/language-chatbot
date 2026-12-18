@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forum management - LinguaChat</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body data-root="../">
+
+    <!-- Wrapper: puts the sidebar and the main content side by side -->
+    <div class="admin-layout">
+
+        <!-- ===== SIDEBAR ===== -->
+        <aside id="side">
+            <h2>LinguaChat</h2>
+
+            <a href="../admin/Admindashboard.html">Dashboard</a>
+            <a href="../admin/users.html">Users Management</a>
+            <a href="../admin/chatbot-settings.html">Chatbot Settings</a>
+            <a href="../admin/forum.html" class="on">Forum Management</a>
+            <a href="../admin/analytics.html">Analytics</a>
+            <a href="../home/profile.html" class="out">Profile</a>
+            <a href="../home/Home.html" class="out" id="logout">Log out</a>
+        </aside>
+        <!-- ===== END SIDEBAR ===== -->
+
+
+        <!-- ===== MAIN CONTENT ===== -->
+        <main>
+
+            <div class="top">
+                <div>
+                    <button id="menu" aria-label="Menu">&#9776;</button>
+                </div>
+
+                <span class="who" id="who"></span>
+            </div>
+
+            <!-- Stat cards (filled in by the page script) -->
+            <div class="stats" id="stats"></div>
+
+
+            <!-- Reported messages -->
+            <div class="card">
+                <h3>Reported messages</h3>
+
+                <div class="bar">
+                    <select id="rs">
+                        <option value="open">Open reports</option>
+                        <option value="">All reports</option>
+                        <option value="removed">Removed</option>
+                        <option value="dismissed">Dismissed</option>
+                    </select>
+                </div>
+
+                <div class="tw">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Message</th>
+                                <th>Posted by</th>
+                                <th>Group</th>
+                                <th>Reason</th>
+                                <th>Reported by</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="rb"></tbody>
+                    </table>
+                </div>
+            </div>
+
+
+            <!-- All messages -->
+            <div class="card">
+                <h3>All messages</h3>
+
+                <div class="bar">
+                    <input id="mq" placeholder="Search by message or user">
+                    <select id="mr"></select>
+                </div>
+
+                <div class="tw">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Message</th>
+                                <th>Posted by</th>
+                                <th>Group</th>
+                                <th>Time</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="mb"></tbody>
+                    </table>
+                </div>
+            </div>
+
+
+            <!-- Discussion groups -->
+            <div class="card">
+                <h3>Discussion groups</h3>
+
+                <div class="bar">
+                    <button class="pri" id="addg">Add group</button>
+                </div>
+
+                <div class="tw">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Group</th>
+                                <th>Messages</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="gb"></tbody>
+                    </table>
+                </div>
+            </div>
+
+
+            <!-- Add / edit group popup -->
+            <dialog id="gdlg">
+                <form id="gf" novalidate>
+                    <h3 id="gt">Add group</h3>
+
+                    <label for="gn">Group name</label>
+                    <input id="gn">
+                    <div class="err" id="eg"></div>
+
+                    <div class="row">
+                        <button type="button" id="gcancel">Cancel</button>
+                        <button class="pri">Save group</button>
+                    </div>
+                </form>
+            </dialog>
+
+        </main>
+        <!-- ===== END MAIN CONTENT ===== -->
+
+    </div>
+
+
+    <!-- ===== SCRIPTS (order matters) ===== -->
+    <script src="../js/data.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/forum.js"></script>
+
+</body>
+</html>

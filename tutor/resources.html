@@ -1,0 +1,108 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Learning Resources | LinguaFlow</title>
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/TutorResources.css">
+  </head>
+
+  <body>
+     <div class="app">
+
+  <!-- ===== STUDENT SIDEBAR (copy to every student page) ===== -->
+  <aside id="side">
+    <h2>LinguaChat</h2>
+    <a href="../tutor/index.html">Dashboard</a>
+      <a href="../tutor/studentsList.html">Students</a>
+      <a href="../tutor/resources.html">Resources</a>
+      <a href="../tutor/forum.html">Forum</a>
+      <a href="../tutor/tutor-analytics.html">Analytics</a>
+    <a href="../home/profile.html" class="out">Profile</a>
+            <a href="../home/Home.html" class="out" id="logout">Log out</a>
+  </aside>
+
+    <main class="resources-page">
+        <div class="top">
+      <div>
+        <button id="menu" aria-label="Menu">&#9776;</button>
+      </div>
+      <span class="who" id="who"></span>
+    </div>
+      <div class="resources-container">
+
+        <div class="resources-heading">
+          <div>
+            <p class="resources-label">TUTOR AREA / RESOURCES</p>
+            <h1>Learning Resources</h1>
+            <p>Manage learning materials for your students.</p>
+          </div>
+
+          <button class="resources-add-btn" id="open-resource">
+            + Add Resource
+          </button>
+        </div>
+
+        <div class="resources-summary">
+          <div class="resources-summary-card">
+            <span>Total Resources</span>
+            <strong id="total-resources">4</strong>
+          </div>
+
+          <div class="resources-summary-card">
+            <span>PDF Materials</span>
+            <strong id="pdf-resources">1</strong>
+          </div>
+
+          <div class="resources-summary-card">
+            <span>Video Lessons</span>
+            <strong id="video-resources">2</strong>
+          </div>
+        </div>
+
+        <div class="resources-main-card">
+          <div class="resources-card-header">
+            <div>
+              <h2>My Resources</h2>
+              <p>Browse and manage shared learning materials.</p>
+            </div>
+
+            <div class="resources-filters">
+              <input
+                id="resource-search"
+                type="search"
+                placeholder="Search resources..."
+              >
+
+              <select id="resource-language">
+                <option value="All">All Languages</option>
+                <option>English</option>
+                <option>French</option>
+                <option>German</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="resources-grid" id="resources-grid"></div>
+
+          <p class="resources-empty" id="resource-empty" hidden>
+            No resources found.
+          </p>
+        </div>
+
+        <p class="resources-note">
+          Phase 1 prototype: resources are sample data.
+          Changes are not saved after refreshing.
+        </p>
+
+      </div>
+
+      <div id="resource-modal-root"></div>
+    </main>
+
+    <script src="../js/resources.js"></script>
+  </body>
+</html>

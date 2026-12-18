@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Discussion Forum | LinguaFlow</title>
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/TutorForum.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+  <!-- ===== STUDENT SIDEBAR (copy to every student page) ===== -->
+  <aside id="side">
+    <h2>LinguaChat</h2>
+    <a href="../tutor/index.html">Dashboard</a>
+      <a href="../tutor/studentsList.html">Students</a>
+      <a href="../tutor/resources.html">Resources</a>
+      <a href="../tutor/forum.html">Forum</a>
+      <a href="../tutor/tutor-analytics.html">Analytics</a>
+    <a href="../home/profile.html" class="out">Profile</a>
+            <a href="../home/Home.html" class="out" id="logout">Log out</a>
+  </aside>
+  <!-- ===== END SIDEBAR ===== -->
+
+
+    <main class="forum-page">
+        <div class="top">
+      <div>
+        <button id="menu" aria-label="Menu">&#9776;</button>
+      </div>
+      <span class="who" id="who"></span>
+    </div>
+
+        <div class="forum-container">
+
+            <div class="forum-heading">
+                <p class="forum-label">TUTOR AREA / FORUM</p>
+                <h1>Discussion Forum</h1>
+                <p>Answer student questions and support their learning.</p>
+            </div>
+
+            <div class="forum-summary">
+
+                <div class="forum-summary-card">
+                    <span>Total Discussions</span>
+                    <strong id="total-discussions">4</strong>
+                </div>
+
+                <div class="forum-summary-card">
+                    <span>Answered</span>
+                    <strong id="answered-discussions">2</strong>
+                </div>
+
+                <div class="forum-summary-card">
+                    <span>Unanswered</span>
+                    <strong id="unanswered-discussions">2</strong>
+                </div>
+
+            </div>
+
+            <div class="forum-main-card">
+
+                <div class="forum-card-header">
+                    <div>
+                        <h2>Student Discussions</h2>
+                        <p>Browse questions and join conversations.</p>
+                    </div>
+
+                    <div class="forum-filters">
+                        <input
+                            id="forum-search"
+                            type="search"
+                            placeholder="Search discussions..."
+                        >
+
+                        <select id="forum-filter">
+                            <option value="All">All Discussions</option>
+                            <option>Answered</option>
+                            <option>Unanswered</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="forum-list" id="forum-list"></div>
+
+                <p class="forum-empty" id="forum-empty" hidden>
+                    No discussions found.
+                </p>
+
+            </div>
+
+            <p class="forum-note">
+                Phase 1 prototype: discussions and replies use sample data.
+                Changes are not saved after refreshing.
+            </p>
+
+        </div>
+
+        <div id="forum-modal-root"></div>
+    </main>
+
+    <script src="../js/forum.js"></script>
+
+</body>
+</html>

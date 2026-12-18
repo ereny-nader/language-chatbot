@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Dashboard</title>
+<link rel="stylesheet" href="../css/Erenystyle.css">
+</head>
+<body>
+  <div class="app">
+ <aside id="side">
+      <h2>LinguaChat</h2>
+      <a href="../student/dashboard.html">Dashboard</a>
+      <a href="../student/quiz.html">Quiz</a>
+      <a href="../student/documents.html">Documents</a>
+      <a href="../student/language.html">Languages</a>
+      <a href="../student/chatbot.html" class="on">Chatbot</a>
+      <a href="../student/discussion.html">Discussion</a>
+      <a href="../home/profile.html" class="out">Profile</a>
+            <a href="../home/Home.html" class="out" id="logout">Log out</a>
+    </aside>
+<main>
+  <div class="top">
+        <div>
+          
+          
+        </div>
+        <span class="who" id="who"></span>
+      </div>
+  <h1>Your progress</h1>
+  <p class="sub">Your quiz results and chatbot conversations for each language you study.</p>
+
+  <h2>Languages</h2>
+  <div class="panel" id="languages"></div>
+
+  <h2>Recent quiz results</h2>
+  <div class="panel" id="results"></div>
+
+  <div class="hist-head">
+    <h2>Chatbot conversations</h2>
+    <button class="btn" id="histBtn" aria-expanded="false" aria-controls="history">Conversation history</button>
+  </div>
+  <div class="panel" id="history" hidden>
+    <div id="list"></div>
+    <div id="viewer" hidden>
+      <button class="btn ghost" id="back">Back to conversations</button>
+      <h3 id="vtitle"></h3>
+      <div id="vmsgs"></div>
+    </div>
+  </div>
+</div>
+</main>
+<script src="../js/dashboard.js"></script><script src="../js/auth.js"></script>
+</body>
+</html>
